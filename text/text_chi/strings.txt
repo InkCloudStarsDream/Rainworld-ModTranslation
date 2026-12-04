@@ -9247,13 +9247,13 @@ pipesea-description|我的第一个区域模组，主要是为了好玩，也是
 Pipe Sea|管道海洋
 
 //3828381557
-scavband-description|雨世界中的威胁曲是由多个独立音轨共同构成的——而现在每段音轨都会有一只拾荒者实时演奏对应部分。<LINE><LINE>当威胁级别上升时，一段音轨会被引入，而对应的拾荒者会跑到屏幕的右上角并实时演奏，一板一眼：鼓手跟随节拍敲鼓，贝斯手演奏低音，歌手歌唱。<LINE><LINE>当音轨淡出时，拾荒者会放下乐器并离开——若再次陷入危险它会回来继续演奏。<LINE><LINE>当播放普通乐曲时，曲名会在角落显示，乐队将实时演奏。可在剧情模式、竞技场、观览模式以及雨甸房间内使用。<LINE><LINE>部分区域会有特邀嘉宾演奏——欢迎亲自去触发它们。<LINE><LINE>大小，位置以及附加功能可以在拓展菜单中设置。
+scavband-description|雨世界中的威胁曲是由多个独立音轨共同构成的——而现在每段音轨都会有一只拾荒者实时演奏对应部分。<LINE><LINE>当威胁级别上升时，一段音轨会被引入，而对应的拾荒者会跑到屏幕的右上角并实时演奏，一板一眼：鼓手跟随节拍敲鼓，贝斯手演奏低音，歌手唱歌。<LINE><LINE>当音轨淡出时，拾荒者会放下乐器并离开——若再次陷入危险它会回来继续演奏。<LINE><LINE>当播放普通乐曲时，曲名会在角落显示，乐队将实时演奏。可在剧情模式、竞技场、观览模式以及雨甸房间内使用。<LINE><LINE>部分区域会有特邀嘉宾演奏——欢迎亲自去触发它们。<LINE><LINE>大小，位置以及附加功能可以在拓展菜单中设置。
 Scavenger Band|拾荒乐队
 Band size|乐队大小
 Shift left / right|左移/右移
 Shift down / up|上移/下移
 Soft spotlight behind playing scavengers|使正在演奏的拾荒者后方发出柔光
-Show the track name under each scavenger|在每个拾荒者下方显示对应音轨名称
+Show the track name under each scavenger|在每个拾荒者下方显示对应轨道名称
 When a song plays, announce it and bring out the whole band|当音乐播放时，显示曲名并使乐队所有成员出场
 Test mode: hold the key below to raise the threat level|试音模式：按住试音键调高威胁层级
 Test key|试音键
@@ -9262,11 +9262,49 @@ Move the band along the top of the screen|将乐队在屏幕顶端左右移动
 Move the band up or down|将乐队上移/下移
 A warm light fades in behind each scavenger while it plays|当拾荒者开始演奏时，它的背后会逐渐亮起柔光
 Which layer of the music each scavenger plays (KICK, BASS, LEAD...)|显示该拾荒者所演奏的是音乐的哪一层级（打击，贝斯，前奏……）
-The threat band packs up and all eight come out, each playing its own part of the song's sound|威胁曲乐队8名成员将全员到齐，然后演奏各自的音轨
+The threat band packs up and all eight come out, each playing its own part of the song's sound|威胁曲乐队8名成员将全员到齐，然后演奏各自的音乐层级
 For watching the band without real danger|观看乐队演奏而不需要真的触发威胁
 Hold it in game to bring the threat music in|在游戏中按住此键主动播放威胁曲
 Band away / back|召唤乐队/遣散乐队
 Press it in game: the whole band leaves the screen; press it again and they come back|游戏中按下此键：使整个乐队离开屏幕；再次按下此键会召唤它们返场
+Band|乐队
+Scavengers|拾荒者
+Sent away, they take their instruments too|让拾荒者离开时带上自己的乐器
+Instruments left lying on the stage go too, so nothing stays in the corner|带走放在舞台上的乐器，这样角落里什么都不会留下
+Who plays|演奏者
+Kind|种类
+Show each scavenger's ID under it|将每只拾荒者的ID显示在下方
+The regulars|默认
+New faces|随机
+My list below|自定义
+Every part has its own scavenger, the same one every time|每种乐器由固定的拾荒者演奏
+Every time a part comes in, someone new walks on to play it|每当新乐器加入，会由一个全新的拾荒者来演奏它
+The eight scavengers below, in the order the parts come in|在下方的8张卡片中选择对应乐器的演奏者
+Who walks on to play: always the same ones, someone new, or the scavengers you pick|演奏者：固定、随机或为你所选择的拾荒者
+All ordinary|全为普通拾荒者
+All elites|全为精英拾荒者
+All templars|全为拾荒者圣堂武士
+All disciples|全为拾荒者门徒
+Mixed tribe|随机
+Ordinary scavengers only|仅限普通拾荒者
+Elites in vulture masks. Needs Downpour or The Watcher|戴着秃鹫面具的精英拾荒者（需要倾盆大雨或观望者DLC）
+Templars in golden cloaks. Needs The Watcher|披着金色斗篷的拾荒者圣堂武士（需要观望者DLC）
+Blindfolded disciples. Needs The Watcher|蒙着眼的拾荒者门徒（需要观望者DLC）
+Mostly ordinary, now and then an elite, templar or disciple|大部分情况下为普通拾荒者，偶尔会出现精英、圣堂武士或门徒
+Which scavengers play. A kind whose DLC is off comes out ordinary|演奏者的品种。若未启用DLC则会显示为普通的样子。
+Elite|精英拾荒者
+Templar|拾荒者圣堂武士
+Disciple|拾荒者门徒
+Ordinary|普通拾荒者
+An ordinary scavenger|一只普通拾荒者
+This scavenger's kind. Without its DLC it comes out ordinary|这只拾荒者的种类。未启用DLC时，所有拾荒者皆为普通拾荒者。
+This scavenger's ID: the number in ID.-1.1234. Leave it empty to skip the card|这只拾荒者的ID是-1.1234。清空ID将跳过该卡片。
+Random|随机
+Put a random scavenger on this card|该卡片选用随机拾荒者
+Spot one you like among the new faces and put its ID on a card|选择你喜欢的拾荒者ID，将它的ID填入卡片
+[RegEX]Every part of the music has its own scavenger\, the same one every time\. To pick them yourself, choose \"My list below\"\.|音乐的每段音轨拥有自己的拾荒者，每次都由同一只拾荒者演奏。若需要自选拾荒者，请选择“自定义”。
+Someone new walks on every time. Liked one? Turn on the IDs below, and put its ID on a card.|乐器每次会由全新拾荒者演奏。喜欢其中一个？开启ID显示，然后把它的ID填入一张卡片。
+The first part to come in is played by scavenger 1, the next by 2, and so on, round again. Type an ID (the number in ID.-1.1234) or press Random. Empty cards are skipped.|第一部分会由拾荒者1号演奏，然后是2号，以此类推，到末尾后从头开始。输入一个ID（如ID.-1.1234）或选择随机。空白卡片会被跳过。
 
 //3829432055
 pj.halloween-description|这是一个专为万圣节制作的剧情模式！与蛞蝓猫们邂逅并交谈，还能获得新能力！

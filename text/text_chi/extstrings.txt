@@ -250,7 +250,7 @@ mod:kingmaxthe2.gravelslug|I wish the best for your future travels.|愿你今后
 
 mod:kingmaxthe2.gravelslug|It's a rock. Unfortunately, I don't have any tea to go along with your unorthidox diet unfortunately.|这是一块石头。可惜我没有茶来搭配你这非比寻常的饮食。
 mod:kingmaxthe2.gravelslug|It's a piece of sharpened rebar... You seem capable of consuming it.<LINE>Careful not to hurt yourself by attempting to do so!|这是一截磨尖的钢筋……你似乎能把它吃下去。小心别伤到自己！
-mod:kingmaxthe2.gravelslug|Is this... Void Fluid? On a weapon like this would prove to be deadly.<LINE>Clever use of your condition little one!、这是……虚空流体？用在这样的武器上会证明是致命的。小家伙，你把自己的特质利用得很巧妙！
+mod:kingmaxthe2.gravelslug|Is this... Void Fluid? On a weapon like this would prove to be deadly.<LINE>Clever use of your condition little one!|这是……虚空流体？用在这样的武器上会证明是致命的。小家伙，你把自己的特质利用得很巧妙！
 
 mod:kingmaxthe2.gravelslug|...Stars...|…星星…
 mod:kingmaxthe2.gravelslug|pretty|真漂亮。
@@ -362,7 +362,7 @@ mod:Sewage_Water.thechampion|I... won't speak to you... if you do that.|你要�
 mod:Sewage_Water.thechampion|<CapPlayerName>, if you do that, I promise you will not speak to you any more.|<CapPlayerName>，如果你干了，我保证不会再和你讲一个字。
 /LTTM驱赶
 mod:Sewage_Water.thechampion|...leave...|…走开…
-mod:Sewage_Water.thechampion|...you…你。
+mod:Sewage_Water.thechampion|...you…|你。
 mod:Sewage_Water.thechampion|...pull the p-plug...|…拔掉电-电池…
 mod:Sewage_Water.thechampion|Here again.|又来了。
 mod:Sewage_Water.thechampion|You.|你。
@@ -467,7 +467,7 @@ mod:Sewage_Water.thechampion|Where exactly did you find this pearl? I imagine yo
 mod:Sewage_Water.thechampion|...Nothing I didn't already know by now...|…现下我已经没有什么不清楚的了……
 /LTTM读天空群岛珍珠3
 mod:Sewage_Water.thechampion|It’s an old conversation log from my friends and I. I was quite naive back then! Let me read it to you:|这是一份我与我朋友旧的对话日志。我那时太天真了！我读给你听：
-\"[1650.800 - PRIVATE]:\r\n Five Pebbles, Chasing Wind, Big Sis Moon, No Significant Harassment|“1650.800 - 私聊五块卵石、追逐清风、月姐、无稽烦忧
+mod:Sewage_Water.thechampion|\"[1650.800 - PRIVATE]:\r\n Five Pebbles, Chasing Wind, Big Sis Moon, No Significant Harassment|“1650.800 - 私聊五块卵石、追逐清风、月姐、无稽烦忧
 mod:Sewage_Water.thechampion|CW: this is in confidence, but apparently a pseudonym \"Erratic Pulse\" has appeared on a nearby Sliverist conversation with ideas about personal ascension.<LINE> Someone here in our vicinity is trying to cross themselves out.|追逐清风：这是机密，但显然在附近的分离派对话中出现了一个化名“不稳脉冲”的家伙，那家伙说了对个人飞升的想法。我们附近有家伙正试图把自己抹去。
 mod:Sewage_Water.thechampion|FP: WhErE dId YoU hEaR tHiS?|五块卵石：亻尔人人口那口斤至刂白勺这个氵肖息？
 mod:Sewage_Water.thechampion|NSH: I wish them super good luck in that endeavor. How is it going to happen? Have the overseers gnaw through bedrock until their entire can crashes down in the void sea?|无稽烦忧：我祝那家伙在这条路上好运连连啊。然后呢？难道让监视者啃穿基岩 ，连同罐头一起掉进虚空之海？

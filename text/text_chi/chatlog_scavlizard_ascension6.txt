@@ -1,4 +1,4 @@
-﻿0-chatlog_scavlizard_ascension6
+0-chatlog_scavlizard_ascension6
 【即时广播】设备清单 - 为傲革新，GA_SUB_924
 
 源节点跟踪：GA_ROOT, GA_COMM12, GA_SUB_924_ROOT

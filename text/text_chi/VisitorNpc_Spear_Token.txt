@@ -1,2 +1,3 @@
+0-VisitorNpc_Spear_Token
 ...
 （它没有嘴，不能说话。）

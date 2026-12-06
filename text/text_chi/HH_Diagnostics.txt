@@ -1,3 +1,4 @@
+0-HH_Diagnostics
 SIU:正在扫描生物特征…
 
 SIU:错误! 生物识别仪器离线。

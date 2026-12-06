@@ -1,4 +1,4 @@
-0MA_A05-White
+0-MA_A05-White
 Bro: 这个房间最初没有这个避难所，也没有通往避难所的杆子。
 
 Bro: 但是FishSwallower丢失了Swamplands的房间编辑器文件，所以我不得不手动编辑屏幕和几何数组。

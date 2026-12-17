@@ -1,0 +1,1 @@
+<LSChatDialogue><vertical5>现在回想起这些地方……它们瞧着可真奇怪。</verticalend><NEXT><LSChatDialogue><vertical5>嗯…稀奇…</verticalend>

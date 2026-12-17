@@ -1,0 +1,1 @@
+<LSChatDialogue><vertical5>老实说，我对这地方的记忆不多……所以告诉不了你什么。</verticalend><NEXT><LSChatDialogue><vertical5>充满了神秘气息，不是吗？一个连神明都不记得的寂静之地……无论这是哪儿……</verticalend>

@@ -1,0 +1,1 @@
+<LSChatDialogue><vertical5>我记得这里有蛾子——渺小、美丽的生物。它们看起来很不寻常……</verticalend><NEXT><LSChatDialogue><vertical5>我不清楚。我从来没有亲眼见过蛾子。它们看着如此……超自然……</verticalend>

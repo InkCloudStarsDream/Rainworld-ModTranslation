@@ -1,0 +1,1 @@
+<LSChatDialogue><vertical5>这里很安静，是吧？</verticalend><NEXT><LSChatDialogue><vertical5>一直如此，自我记事起就是这样。</verticalend>

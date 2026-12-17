@@ -8806,7 +8806,12 @@ The Successor|承愿
 Successor|承愿
 successor|承愿
 CHAPTER 1: ORIGINS<LINE>A traveler who encountered a dying god and inherited his legacy.|第一章：起始<LINE>一只旅行者遇到了垂死的神明，并继承了他的遗余。
-Crystal Mines (Beta)|结晶矿洞（测试）
+Crystal Ruins|结晶废墟
+Crystal Mines|结晶矿洞
+Undercity|地下城
+Underundercity|地下地下城
+Home|家园
+Green Temples|苍绿神庙
 
 //3777864252
 Sannorama

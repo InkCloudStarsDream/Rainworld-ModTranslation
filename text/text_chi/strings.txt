@@ -4910,10 +4910,10 @@ With nothing to help besides your curiosity,<LINE> you set to seek stories and t
 
 //3413539281
 aaahhtoohot-description|一片坐落在奇怪山丘上的沙漠……它隐藏了什么？<LINE>……什么都没有。这是我的第一个区域，体现了我学习如何制作优秀区域的过程。如果你不喜欢线性区域，不要玩它。<LINE>你可以从外层空间的某处进入这个区域，我相信。<LINE>这个区域还需要：RegionKit, Custom Region Support, POM (我认为)和Lunacy.
-Hot Roots|灼热根源
+Searing Rootlet|炽热之根
 Roots|根源
 Steam Plant|蒸汽工厂
-Desert Hill|沙山
+Desert Hill|沙丘
 Forsaken Rail|遗弃铁路
 
 //3416325333
@@ -6185,6 +6185,11 @@ Starlit Spire|烁星高塔
 The Spine|山脊
 Reticent Line|缄默航线
 ashenbow-description|一个随着时间流逝而衰败的超低温的卫星发射通信基地，连接农场阵列和阴影城堡。该区域有71个房间（不包括业力门/庇护所），新的威胁/环境音乐，4颗有色珍珠以及一个回响。祝探索愉快！<LINE><LINE>圣徒无法进入该区域(暂时…我计划在大修部分房间后添加圣徒线)。发现问题时会进行更新，另外提高生活质量（对这个有点陌生）。观望者DLC非必须选项，但如果你安装了，会生成一些其他生物：D<LINE><LINE>owlsquish -区域和音乐<LINE><LINE>Artisticallycaffeinated-区域背景CG<LINE><LINE>Boo（Hayden McAlpine-Hall）和@hello_bjf -额外贴图
+
+//3478793146
+azeite.stagnantrailways-description|增加附有3个子区域的区域，讲述一些《雨世界》的背景故事中鲜有触及的部分。
+Stagnant Railways|停运铁路
+The fissure|裂缝
 
 //3479823994
 Coastal Building|临海建筑

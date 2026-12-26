@@ -9369,3 +9369,14 @@ Surface
 //3849925463
 fuzzy.pocket_region_waterfall-description|一个以“瀑布”为灵感的练习区域。连接着郊区与管道堆场，是一个非常小的区域。非常值得探索！
 Waterfall|瀑布
+
+//3862463847
+Overgrown Alley|繁茂草径
+overgrownalley-description|为郊外增加了一个小型子区域
+
+//3862488011
+Processing Plant|处理设施
+ProcessingPlant-description|这些曾被废弃的设施已重新开始运作，以在伟大问题的解决中起到帮助。
+Scuttled Factories|被损毁的工厂
+Cold|寒冷
+Pillar Grove|柱林
